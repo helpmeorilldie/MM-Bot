@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#b5121b">
+
+    <title>Neoro | Telegram</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #100809;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px 25px;
+            width: 90%;
+            max-width: 400px;
+            background: #201416;
+            border-radius: 20px;
+            border: 1px solid #482025;
+        }
+
+        h1 {
+            font-size: 32px;
+        }
+
+        p {
+            color: #aaa;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: block;
+            padding: 15px;
+            background: #c51622;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #e01d2b;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>NEORO</h1>
+
+    <p>Redirecting you to our Telegram contact...</p>
+
+    <a class="btn" href="tg://resolve?domain=Neoro">
+        Open Telegram
+    </a>
+
+</div>
+
+<script>
+    window.location.href = "tg://resolve?domain=Neoro";
+</script>
+
+</body>
+</html>
